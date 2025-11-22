@@ -1,0 +1,76 @@
+.body{
+    background-color:rgb(1, 34, 61);
+}
+
+.Card{
+    background-color: blueviolet;
+    /* padding: 10px; */
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+
+.Card2{
+    background-color: rgb(214, 129, 89);
+    /* padding: 10px; */
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+.Card3{
+    background-color: rgb(97, 214, 230);
+    /* padding: 10px; */
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+.Card4{
+    background-color: rgb(235, 91, 139);
+    /* padding: 10px; */
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+.Card5{
+    
+    background-color: rgba(151, 248, 127, 0.671);
+    /* padding: 10px; */
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+.Card6{
+    background-color: blueviolet;
+    /* padding: 10px; */
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+.Card7{
+    background-color: rgb(213, 226, 33);
+    /* padding: 10px; */
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+.InCard{
+    background-color: rgb(5747EA);
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+.workcard{
+    background-color: hsl(229, 44%, 26%);
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+    
+}
+
+
+.gridOne {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.bigcard{
+    grid-row: 1 / 3;
+}
+
+
+.WhiteText{
+color: white;
+}
+
